@@ -1,18 +1,20 @@
 print("---calculadora---")
-n1 = float(input("digite um numero"))
-n2 = float(input("digite um numero"))
-operador = input("informe o operador (+.-,/,*)")
+n1 = float(input("Digite um número: "))
+n2 = float(input("Digite outro número: "))
+operador = input("Informe o operador (+, -, /, *): ")
 
-if operador =='+':
-    resultado = (n1 + n2)
+if operador == '+':
+    resultado = n1 + n2
+elif operador == '-':
+    resultado = n1 - n2
+elif operador == '/':
+    if n2 != 0:  
+        resultado = n1 / n2
+    else:
+        resultado = "Erro: Divisão por zero!"
+elif operador == '*':
+    resultado = n1 * n2
+else:
+    resultado = "Operador inválido!"
 
-    elif operador =='-':
-    resultado = (n1 - n2)
-
-   elif operador =='/':
-    resultado = (n1 / n2)
-
-   else operador =='*':
-    resultado = (n1 * n2)
-
-    print(f"resultado: (resultado)")
+print(f"Resultado: {resultado}")
